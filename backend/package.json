@@ -1,0 +1,28 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@aws-sdk/client-textract": "^3.940.0",
+    "@zxing/library": "^0.21.3",
+    "aws-sdk": "^2.1692.0",
+    "cors": "^2.8.5",
+    "crypto": "^1.0.1",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "jimp": "^1.6.0",
+    "multer": "^2.0.2",
+    "node-forge": "^1.3.2",
+    "nodemon": "^3.1.11",
+    "qrcode-reader": "^1.0.4",
+    "sharp": "^0.34.5"
+  },
+  "type": "module"
+}
